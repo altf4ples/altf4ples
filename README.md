@@ -12,7 +12,7 @@
 
 - **Языки:** Go, Python, SQL
 - **Backend:** REST API, PostgreSQL, Redis, Docker
-- **Инструменты:** Git, Linux, GitHub Actions
+- **Инструменты:** Git, Linux, GitHub Actions, unit-тесты
 - **Изучаю:** Kafka, Grafana, Kubernetes
 
 ## Контакты
