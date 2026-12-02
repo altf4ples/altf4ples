@@ -11,8 +11,8 @@
 ## Стек
 
 - **Языки:** Go, Python, SQL
-- **Backend:** REST API, PostgreSQL, Redis, Docker
-- **Инструменты:** Git, Linux, GitHub Actions, unit-тесты
+- **Backend:** REST API, PostgreSQL, Redis, Docker, unit-тесты
+- **Инструменты:** Git, Linux, GitHub Actions
 - **Изучаю:** Kafka, Grafana, Kubernetes
 
 ## Контакты
